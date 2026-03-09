@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* QuantAI Dashboard — 디자인 시스템 (기술명세서 9.1) */
+:root {
+  /* 다크 모드 기본 */
+  --bg-base: #0F1117;
+  --bg-elevated: #1A1F2E;
+  --bg-card: #252B3B;
+  --accent-primary: #2E86AB;
+  --accent-secondary: #00D4AA;
+  --text-primary: #F4F4F5;
+  --text-muted: #A1A1AA;
+  --border: #27272A;
+  /* 수익/손실 */
+  --profit: #22C55E;
+  --loss: #EF4444;
+  --chart-up: #3B82F6;
+  --chart-down: #EF4444;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 스크롤바 스타일 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-elevated);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
