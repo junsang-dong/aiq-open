@@ -23,6 +23,10 @@ npm run dev
 
 - **KOSPI MCap TOP20** 등 API 데이터를 로컬에서 쓰려면 `vercel dev`로 실행하면 프론트와 Python API(`/api/kospi_mcap_top20`)가 함께 동작합니다. (FinanceDataReader 사용, API 키 불필요)
 
+## Vercel 배포
+
+GitHub 저장소 [junsang-dong/aiq-open](https://github.com/junsang-dong/aiq-open)를 Vercel에 연결하면 자동 배포됩니다. 자세한 단계는 **[DEPLOY_VERCEL.md](./DEPLOY_VERCEL.md)**를 참고하세요.
+
 ## 빌드
 
 ```bash
